@@ -1,7 +1,8 @@
 <!--
   Forty: a live demo of a new song, one take on two mics, mixed in GarageBand
   (EQ, light compression, volume rides, a short hall) and mastered to about
-  -12.5 LUFS, with the ends trimmed. The source is music/Forty - mix v1.wav.
+  -13.7 LUFS, trimmed and faded in GarageBand. The source is
+  music/Forty - mix v3.wav, encoded as is.
 
   Unlisted, not private, like /seven-inch: nothing links to it, it's noindexed
   (nuxt.config.ts) and so is its audio (public/customHttp.json), but anyone
