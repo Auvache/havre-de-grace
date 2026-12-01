@@ -1,7 +1,7 @@
 <!--
-  Forty: a live demo of a new song, one take on two mics, played as it was
-  recorded: only the guitar brought up, the ends trimmed, and the whole thing
-  raised to a normal listening volume.
+  Forty: a live demo of a new song, one take on two mics, mixed in GarageBand
+  (EQ, light compression, volume rides, a short hall) and mastered to about
+  -12.5 LUFS, with the ends trimmed. The source is music/Forty - mix v1.wav.
 
   Unlisted, not private, like /seven-inch: nothing links to it, it's noindexed
   (nuxt.config.ts) and so is its audio (public/customHttp.json), but anyone
