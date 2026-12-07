@@ -32,7 +32,7 @@ export const pressBios: PressBio[] = [
     id: 'medium-bio',
     label: 'Medium bio',
     usage: 'A single paragraph — show announcements, blog posts, newsletters.',
-    text: `Havre De Grace is the musical alias of singer-songwriter Stefan Auvache Bradley, who writes and records his own songs. He was raised on an eclectic mix of Led Zeppelin, REO Speedwagon, Heart, Michael Jackson and Donny Osmond, and found his own footing later in the songwriting of Bob Dylan, Jack White, John Mayer and Kristian Matsson's Tallest Man on Earth. His debut album, I Want to Be Yours and Other Songs, arrived in July 2025 under the name Stefan Auvache. Into the Wild followed on July 17, 2026 — a record built to be heard front to back.`,
+    text: `Havre De Grace is the musical alias of singer-songwriter Stefan Auvache Bradley, who writes and records his own songs. He was raised on an eclectic mix of Led Zeppelin, REO Speedwagon, Heart, Michael Jackson and Donny Osmond, and found his own footing later in the songwriting of Bob Dylan, Jack White, John Mayer, The Arcadian Wild and Kristian Matsson's Tallest Man on Earth. His debut album, I Want to Be Yours and Other Songs, arrived in July 2025 under the name Stefan Auvache. Into the Wild followed on July 17, 2026 — a record built to be heard front to back.`,
   },
   {
     id: 'long-bio',
@@ -42,7 +42,7 @@ export const pressBios: PressBio[] = [
 
 "I love music and music loves me. I can't help but play the guitar and write songs."
 
-Stefan was raised on an eclectic mix of music, ranging from Led Zeppelin, REO Speedwagon, and Heart to Michael Jackson and Donny Osmond. As he grew up and branched out into his own musical discoveries, he fell in love with the music of Bob Dylan, Jack White, John Mayer, and Kristian Matsson's Tallest Man on Earth. All of these influences have shaped him as a guitar player, a songwriter, and a person.
+Stefan was raised on an eclectic mix of music, ranging from Led Zeppelin, REO Speedwagon, and Heart to Michael Jackson and Donny Osmond. As he grew up and branched out into his own musical discoveries, he fell in love with the music of Bob Dylan, Jack White, John Mayer, The Arcadian Wild, and Kristian Matsson's Tallest Man on Earth. All of these influences have shaped him as a guitar player, a songwriter, and a person.
 
 His first album, I Want to Be Yours and Other Songs, was originally released under the moniker Stefan Auvache in July 2025. His second album, Into the Wild, was released on July 17, 2026, and represents the true beginning of the Havre De Grace project. Its songs were selected, organized, and produced with the intention of being listened to as a whole body of work, exploring what music means to the artist and the listener — adventure, creativity, self-identity, and a medium for working through big emotions.`,
   },

@@ -25,7 +25,7 @@ export const bioParagraphs: BioParagraph[] = [
     emphasis: true,
   },
   {
-    text: 'Stefan was raised on an eclectic mix of music, ranging from Led Zeppelin, REO Speedwagon, and Heart to Michael Jackson and Donny Osmond. As he grew up and branched out into his own musical discoveries, he fell in love with the music of Bob Dylan, Jack White, John Mayer, and Kristian Matsson\'s Tallest Man on Earth. All of these influences have shaped him as a guitar player, a songwriter, and a person.',
+    text: 'Stefan was raised on an eclectic mix of music, ranging from Led Zeppelin, REO Speedwagon, and Heart to Michael Jackson and Donny Osmond. As he grew up and branched out into his own musical discoveries, he fell in love with the music of Bob Dylan, Jack White, John Mayer, The Arcadian Wild, and Kristian Matsson\'s Tallest Man on Earth. All of these influences have shaped him as a guitar player, a songwriter, and a person.',
   },
   {
     text: 'His first album, I Want to Be Yours and Other Songs, was originally released under the moniker Stefan Auvache in July 2025. His second album, Into the Wild, was released in July 2026.',
